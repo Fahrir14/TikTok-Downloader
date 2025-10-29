@@ -1,0 +1,88 @@
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #8e2de2 0%, #4a00e0 100%);
+  margin: 0;
+  padding: 20px;
+  color: white;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 6px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+#downloadBtn {
+  background: #ff2d75;
+  color: white;
+  width: 100%;
+  font-size: 18px;
+}
+
+#downloadBtn:hover {
+  background: #e02050;
+  transform: scale(1.02);
+}
+
+#btnVideo {
+  background: #ff4d4d;
+  color: white;
+}
+
+#btnAudio {
+  background: #4caf50;
+  color: white;
+}
+
+.buttons {
+  margin: 20px 0;
+}
+
+video, img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+code {
+  background: rgba(0,0,0,0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
+
+.footer p {
+  margin: 5px 0;
+}

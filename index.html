@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎥 TikTok Downloader By Fahri</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎥 TikTok Downloader By Fahri</h1>
+    <p>Tiktok Downloader Tanpa Watermark</p>
+
+    <input type="text" id="urlInput" placeholder="Tempel Link TikTok Disini" />
+    <button id="downloadBtn">🔍 Proses</button>
+
+    <div id="loading" style="display: none; margin: 20px;">
+      <p>🔄 Memproses... Mohon tunggu ⏳</p>
+    </div>
+
+    <div id="result" style="display: none; margin-top: 20px;">
+      <img id="cover" style="width: 100%; max-width: 300px; border-radius: 8px;" />
+      <h3 id="title"></h3>
+      <p>oleh: <strong id="author"></strong> • Durasi: <span id="duration"></span> detik</p>
+
+      <video id="previewVideo" controls style="width: 100%; margin: 15px 0; border-radius: 8px;"></video>
+
+      <div class="buttons">
+        <button id="btnVideo">⬇️ Unduh Video (MP4)</button>
+        <button id="btnAudio">🔊 Unduh Audio (MP3)</button>
+      </div>
+    </div>
+
+    <div id="error" style="color: #ff6b6b; margin-top: 15px; display: none;"></div>
+  </div>
+
+  <footer class="footer">
+   <p>&copy; 2025 TikTok Downloader By Fahri. All rights reserved.</p>
+    <p style="font-size: 0.85em; opacity: 0.8;">
+      This tool is for personal use only. We are not affiliated with TikTok or ByteDance.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
